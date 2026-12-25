@@ -1,11 +1,7 @@
 .*.swp
 *~
 *.tmp
-build-stamp
-build/
-dist/
-include/*
-lib/*
-examples/*
-inst
+build-*
 .DS_Store
+config.*.cache
+version_override.mk
